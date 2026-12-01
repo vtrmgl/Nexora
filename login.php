@@ -58,7 +58,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
     <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="logo-nexora" href="img/logo-nexora.svg" type="image/x-icon">
+    <link rel="icon" href="img/logo-nexora.svg" type="image/svg+xml">
 </head>
 <body>
     
