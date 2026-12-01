@@ -12,197 +12,197 @@
 
     <main>
         <div class="banner-promocional">
-            <input type="button" value="&lt;" id="botao-esquerdo">
-            <input type="button" value="&gt;" id="botao-direito">
-            <img src="https://static.vecteezy.com/ti/vetor-gratis/p1/11995993-banner-horizontal-de-evento-de-promocao-de-venda-com-desconto-vetor.jpg" alt="img-generica-promocional" id="img-promocional">
+            <input type="button" value="&lt;" class="botao-banner-promocional" id="botao-esquerdo">
+            <input type="button" value="&gt;" class="botao-banner-promocional" id="botao-direito">
+            <img src="https://static.vecteezy.com/ti/vetor-gratis/p1/11995993-banner-horizontal-de-evento-de-promocao-de-venda-com-desconto-vetor.jpg" alt="img-generica-promocional" id="img-banner-promocional">
         </div>
-        <h2 class="titulo-grid-produtos-horizontais">Novidades</h2>
-        <div class="grid-produtos-horizontais">
-            <div class="grid-horizontal">
+        <h2 class="titulo-grid-cards-produto">Novidades</h2>
+        <div class="grid-horizontal-cards-produto">
+            <div class="card-produto">
                 <a href="#">
                     <img src="https://images.kabum.com.br/produtos/fotos/85198/85198_1484306114_gg.jpg" alt="img-produto">
-                    <p id="info-produto-grid-horizontal">SSD Kingston A400, 480GB, SATA III, 2.5", Leitura: 500MB/s, Gravação: 450MB/s, Preto - SA400S37/480G</p>
-                    <p id="preco-produto-grid-horizontal">R$ 569,99</p>
+                    <p class="info-produto-card-produto">SSD Kingston A400, 480GB, SATA III, 2.5", Leitura: 500MB/s, Gravação: 450MB/s, Preto - SA400S37/480G</p>
+                    <p class="preco-produto-card-produto">R$ 569,99</p>
                 </a>
             </div>
-            <div class="grid-horizontal">
+            <div class="card-produto">
                 <a href="#">
                     <img src="https://images.kabum.com.br/produtos/fotos/747516/monitor-gamer-asus-tuf-27-qhd-210hz-0-3ms-fast-ips-g-sync-comp-freesync-premium-hdr10-som-integrado-vg27aq5a_1779197587_gg.jpg" alt="img-produto">
-                    <p id="info-produto-grid-horizontal">Monitor Gamer ASUS TUF 27", QHD, 210Hz, 0.3ms, Fast IPS, G-Sync Comp, FreeSync Premium, HDR10</p>
-                    <p id="preco-produto-grid-horizontal">R$ 1.299,99</p>
+                    <p class="info-produto-card-produto">Monitor Gamer ASUS TUF 27", QHD, 210Hz, 0.3ms, Fast IPS, G-Sync Comp, FreeSync Premium, HDR10</p>
+                    <p class="preco-produto-card-produto">R$ 1.299,99</p>
                 </a>
             </div>
-            <div class="grid-horizontal">
+            <div class="card-produto">
                 <a href="#">
                     <img src="https://images.kabum.com.br/produtos/fotos/626784/ssd-pcie-husky-thunderboost-256gb-m-2-nvme-leitura-1800mb-s-gravacao-1100mb-s-hssd002256_1745951719_gg.jpg" alt="img-produto">
-                    <p id="info-produto-grid-horizontal">SSD PCIe Husky ThunderBoost, 256GB, M.2 NVMe, Leitura 1800MB/s, Gravação 1100MB/s - HSSD002256</p>
-                    <p id="preco-produto-grid-horizontal">R$ 403,99</p>
+                    <p class="info-produto-card-produto">SSD PCIe Husky ThunderBoost, 256GB, M.2 NVMe, Leitura 1800MB/s, Gravação 1100MB/s - HSSD002256</p>
+                    <p class="preco-produto-card-produto">R$ 403,99</p>
                 </a>
             </div>
-            <div class="grid-horizontal">
+            <div class="card-produto">
                 <a href="#">
                     <img src="https://images.kabum.com.br/produtos/fotos/593795/corsair-m65-rgb-ultra-gaming-mouse-backlit-rgb-led-optical-silver-alu-black-ch-9309411-na2_1729765851_gg.jpg" alt="img-produto">
-                    <p id="info-produto-grid-horizontal">Mouse Gamer Corsair M65 Ultra, RGB LED, 26000 DPI, 8 Botões, Optical, Preto - CH-9309411-NA2</p>
-                    <p id="preco-produto-grid-horizontal">R$ 319,99</p>
+                    <p class="info-produto-card-produto">Mouse Gamer Corsair M65 Ultra, RGB LED, 26000 DPI, 8 Botões, Optical, Preto - CH-9309411-NA2</p>
+                    <p class="preco-produto-card-produto">R$ 319,99</p>
                 </a>
             </div>
-            <div class="grid-horizontal">
+            <div class="card-produto">
                 <a href="#">
                     <img src="https://images.kabum.com.br/produtos/fotos/997977/teclado-mecanico-sem-fio-attack-shark-x85-pro-rgb-tri-mode-moonlit-night_1781003108_gg.jpg" alt="img-produto">
-                    <p id="info-produto-grid-horizontal">Teclado Sem Fio Mecânico Gamer Attack Shark X85PRO, RGB, Tela Integrada, Tri-Mode Wireless Bluetooth USB-C</p>
-                    <p id="preco-produto-grid-horizontal">R$ 399,99</p>
+                    <p class="info-produto-card-produto">Teclado Sem Fio Mecânico Gamer Attack Shark X85PRO, RGB, Tela Integrada, Tri-Mode Wireless Bluetooth USB-C</p>
+                    <p class="preco-produto-card-produto">R$ 399,99</p>
                 </a>
             </div>
         </div>
-        <h2 class="titulo-grid-produtos-horizontais">Ofertas em destaque</h2>
-        <div class="grid-produtos-horizontais">
-            <div class="grid-horizontal">
+        <h2 class="titulo-grid-cards-produto">Ofertas em destaque</h2>
+        <div class="grid-horizontal-cards-produto">
+            <div class="card-produto">
                 <a href="#">
                     <img src="https://images.kabum.com.br/produtos/fotos/114781/placa-mae-gigabyte-b550m-aorus-elite-amd-am4-micro-atx-ddr4_1594908595_gg.jpg" alt="img-produto">
-                    <p id="info-produto-grid-horizontal">Placa-Mãe Gigabyte B550M Aorus Elite Rev. 1.3, AMD AM4, Micro ATX, DDR4, Preto - B550M AORUS ELITE</p>
-                    <p id="preco-produto-grid-horizontal">R$ 709,99</p>
+                    <p class="info-produto-card-produto">Placa-Mãe Gigabyte B550M Aorus Elite Rev. 1.3, AMD AM4, Micro ATX, DDR4, Preto - B550M AORUS ELITE</p>
+                    <p class="preco-produto-card-produto">R$ 709,99</p>
                 </a>
             </div>
-            <div class="grid-horizontal">
+            <div class="card-produto">
                 <a href="#">
                     <img src="https://images.kabum.com.br/produtos/fotos/761532/placa-de-video-asus-dual-rtx5060ti-o8g-90yv0mp2-m0na00_1744739054_gg.jpg" alt="img-produto">
-                    <p id="info-produto-grid-horizontal">Placa de Vídeo ASUS RTX 5060 TI DUAL O8G NVIDIA GeForce, 8GB, GDDR7, DLSS, Ray Tracing</p>
-                    <p id="preco-produto-grid-horizontal">R$ 3.299,99</p>
+                    <p class="info-produto-card-produto">Placa de Vídeo ASUS RTX 5060 TI DUAL O8G NVIDIA GeForce, 8GB, GDDR7, DLSS, Ray Tracing</p>
+                    <p class="preco-produto-card-produto">R$ 3.299,99</p>
                 </a>
             </div>
-            <div class="grid-horizontal">
+            <div class="card-produto">
                 <a href="#">
                     <img src="https://media.pichau.com.br/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/l/n/lnm790x512g-rnnng2.jpg" alt="img-produto">
-                    <p id="info-produto-grid-horizontal">SSD Lexar NM790, 512GB, M.2 2280, PCIe NVMe, Leitura 7200MB/s, Gravacao 4400MB/s, LNM790X512G-RNNNG</p>
-                    <p id="preco-produto-grid-horizontal">R$ 699,99</p>
+                    <p class="info-produto-card-produto">SSD Lexar NM790, 512GB, M.2 2280, PCIe NVMe, Leitura 7200MB/s, Gravacao 4400MB/s, LNM790X512G-RNNNG</p>
+                    <p class="preco-produto-card-produto">R$ 699,99</p>
                 </a>
             </div>
-            <div class="grid-horizontal">
+            <div class="card-produto">
                 <a href="#">
                     <img src="https://media.pichau.com.br/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/g/pg-ntn-rbw011227.jpg" alt="img-produto">
-                    <p id="info-produto-grid-horizontal">Combo Gamer Pichau Netuno 4x1, Rainbow, Teclado ABNT2, Mouse 8000DPI, Mousepad Medio, Headset Drivers 50mm</p>
-                    <p id="preco-produto-grid-horizontal">R$ 160,99</p>
+                    <p class="info-produto-card-produto">Combo Gamer Pichau Netuno 4x1, Rainbow, Teclado ABNT2, Mouse 8000DPI, Mousepad Medio, Headset Drivers 50mm</p>
+                    <p class="preco-produto-card-produto">R$ 160,99</p>
                 </a>
             </div>
-            <div class="grid-horizontal">
+            <div class="card-produto">
                 <a href="#">
                     <img src="https://media.pichau.com.br/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/z/n/zno-vzonpro-bl02v5296461214.jpg" alt="img-produto">
-                    <p id="info-produto-grid-horizontal">Extensor de Tela Duplo Para Notebook Zinnia Vision Pro, 14 Pol, IPS, 60Hz, DP/Tipo-C, ZNO-VZONPRO-BL02</p>
-                    <p id="preco-produto-grid-horizontal">R$ 1.459,99</p>
+                    <p class="info-produto-card-produto">Extensor de Tela Duplo Para Notebook Zinnia Vision Pro, 14 Pol, IPS, 60Hz, DP/Tipo-C, ZNO-VZONPRO-BL02</p>
+                    <p class="preco-produto-card-produto">R$ 1.459,99</p>
                 </a>
             </div>
         </div>
-        <h2 class="titulo-grid-produtos-horizontais">Processadores</h2>
-        <div class="grid-produtos-horizontais">
-            <div class="grid-horizontal">
+        <h2 class="titulo-grid-cards-produto">Processadores</h2>
+        <div class="grid-horizontal-cards-produto">
+            <div class="card-produto">
                 <a href="#">
                     <img src="https://media.pichau.com.br/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/b/x/bx80768270k.jpg" alt="img-produto">
-                    <p id="info-produto-grid-horizontal">Processador Intel Core Ultra 7 270K Plus, 24-Core, 24-Threads, 3.7Ghz (5.5GHz Turbo), Cache 36MB, LGA1851</p>
-                    <p id="preco-produto-grid-horizontal">R$ 2.229,99</p>
+                    <p class="info-produto-card-produto">Processador Intel Core Ultra 7 270K Plus, 24-Core, 24-Threads, 3.7Ghz (5.5GHz Turbo), Cache 36MB, LGA1851</p>
+                    <p class="preco-produto-card-produto">R$ 2.229,99</p>
                 </a>
             </div>
-            <div class="grid-horizontal">
+            <div class="card-produto">
                 <a href="#">
                     <img src="https://media.pichau.com.br/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/0/100-100000261box.jpg" alt="img-produto">
-                    <p id="info-produto-grid-horizontal">Processador AMD Ryzen 5 5600GE, 6-Core, 12-Threads, 3.4GHz (4.4GHz Turbo), Cache 19MB, AM4</p>
-                    <p id="preco-produto-grid-horizontal">R$ 869,99</p>
+                    <p class="info-produto-card-produto">Processador AMD Ryzen 5 5600GE, 6-Core, 12-Threads, 3.4GHz (4.4GHz Turbo), Cache 19MB, AM4</p>
+                    <p class="preco-produto-card-produto">R$ 869,99</p>
                 </a>
             </div>
-            <div class="grid-horizontal">
+            <div class="card-produto">
                 <a href="#">
                     <img src="https://media.pichau.com.br/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/0/100-100001973wof.jpg" alt="img-produto">
-                    <p id="info-produto-grid-horizontal">Processador AMD Ryzen 7 9850X3D, 8-Core, 16-Threads, 4.7GHz (5.6GHz Turbo), Cache 104MB, AM5</p>
-                    <p id="preco-produto-grid-horizontal">R$ 3.299,99</p>
+                    <p class="info-produto-card-produto">Processador AMD Ryzen 7 9850X3D, 8-Core, 16-Threads, 4.7GHz (5.6GHz Turbo), Cache 104MB, AM5</p>
+                    <p class="preco-produto-card-produto">R$ 3.299,99</p>
                 </a>
             </div>
-            <div class="grid-horizontal">
+            <div class="card-produto">
                 <a href="#">
                     <img src="https://media.pichau.com.br/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/b/x/bx80768225f.jpg" alt="img-produto">
-                    <p id="info-produto-grid-horizontal">Processador Intel Core Ultra 5 225F, 10-Core, 10-Threads, 3.3GHz (4.9GHz Turbo), Cache 20MB, LGA1851</p>
-                    <p id="preco-produto-grid-horizontal">R$ 579,99</p>
+                    <p class="info-produto-card-produto">Processador Intel Core Ultra 5 225F, 10-Core, 10-Threads, 3.3GHz (4.9GHz Turbo), Cache 20MB, LGA1851</p>
+                    <p class="preco-produto-card-produto">R$ 579,99</p>
                 </a>
             </div>
-            <div class="grid-horizontal">
+            <div class="card-produto">
                 <a href="#">
                     <img src="https://media.pichau.com.br/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/b/x/bx8071512900kf-br1.jpg" alt="img-produto">
-                    <p id="info-produto-grid-horizontal">Processador Intel Core i9-12900KF, 16-Core, 24-Threads, 3.2GHz (5.2GHz Turbo), Cache 30MB, LGA1700</p>
-                    <p id="preco-produto-grid-horizontal">R$ 2.299,99</p>
+                    <p class="info-produto-card-produto">Processador Intel Core i9-12900KF, 16-Core, 24-Threads, 3.2GHz (5.2GHz Turbo), Cache 30MB, LGA1700</p>
+                    <p class="preco-produto-card-produto">R$ 2.299,99</p>
                 </a>
             </div>
         </div>
-        <h2 class="titulo-grid-produtos-horizontais">Placas de Vídeo</h2>
-        <div class="grid-produtos-horizontais">
-            <div class="grid-horizontal">
+        <h2 class="titulo-grid-cards-produto">Placas de Vídeo</h2>
+        <div class="grid-horizontal-cards-produto">
+            <div class="card-produto">
                 <a href="#">
                     <img src="https://media.pichau.com.br/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/9/1/912-v531-676-nac6.jpg" alt="img-produto">
-                    <p id="info-produto-grid-horizontal">Placa de VIdeo MSI GeForce RTX 5080 Ventus 3X OC, 16GB, GDDR7, 256-bit, 912-V531-676-NAC</p>
-                    <p id="preco-produto-grid-horizontal">R$ 11.999,99</p>
+                    <p class="info-produto-card-produto">Placa de VIdeo MSI GeForce RTX 5080 Ventus 3X OC, 16GB, GDDR7, 256-bit, 912-V531-676-NAC</p>
+                    <p class="preco-produto-card-produto">R$ 11.999,99</p>
                 </a>
             </div>
-            <div class="grid-horizontal">
+            <div class="card-produto">
                 <a href="#">
                     <img src="https://media.pichau.com.br/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/d/u/dual-rtx5060ti-o8g-nac1.jpg" alt="img-produto">
-                    <p id="info-produto-grid-horizontal">Placa de Video Asus GeForce RTX 5060 Ti Dual OC, 8GB, GDDR7, 128-bit, DUAL-RTX5060TI-O8G-NAC</p>
-                    <p id="preco-produto-grid-horizontal">R$ 2.989,99</p>
+                    <p class="info-produto-card-produto">Placa de Video Asus GeForce RTX 5060 Ti Dual OC, 8GB, GDDR7, 128-bit, DUAL-RTX5060TI-O8G-NAC</p>
+                    <p class="preco-produto-card-produto">R$ 2.989,99</p>
                 </a>
             </div>
-            <div class="grid-horizontal">
+            <div class="card-produto">
                 <a href="#">
                     <img src="https://media.pichau.com.br/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/n/e/ne63050018je-1072e-nac1.jpg" alt="img-produto">
-                    <p id="info-produto-grid-horizontal">Placa de Video Gainward GeForce RTX 3050 Pegasus, 6GB, GDDR6, 96-bit, NE63050018JE-1072E-NAC</p>
-                    <p id="preco-produto-grid-horizontal">R$ 1.289,99</p>
+                    <p class="info-produto-card-produto">Placa de Video Gainward GeForce RTX 3050 Pegasus, 6GB, GDDR6, 96-bit, NE63050018JE-1072E-NAC</p>
+                    <p class="preco-produto-card-produto">R$ 1.289,99</p>
                 </a>
             </div>
-            <div class="grid-horizontal">
+            <div class="card-produto">
                 <a href="#">
                     <img src="https://img.terabyteshop.com.br/produto/g/placa-de-video-vinik-amd-radeon-rx-580-8gb-gddr5-256-bits-gpuvk580v28gb2f_275786.jpg" alt="img-produto">
-                    <p id="info-produto-grid-horizontal">Placa de Vídeo Vinik AMD Radeon RX 580, 8GB, GDDR5, 256 Bits, GPUVK580V28GB2F</p>
-                    <p id="preco-produto-grid-horizontal">R$ 879,99</p>
+                    <p class="info-produto-card-produto">Placa de Vídeo Vinik AMD Radeon RX 580, 8GB, GDDR5, 256 Bits, GPUVK580V28GB2F</p>
+                    <p class="preco-produto-card-produto">R$ 879,99</p>
                 </a>
             </div>
-            <div class="grid-horizontal">
+            <div class="card-produto">
                 <a href="#">
                     <img src="https://media.pichau.com.br/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/g/v/gv-n5080aorus-if-16gd4.jpg" alt="img-produto">
-                    <p id="info-produto-grid-horizontal">Placa de Video Gigabyte GeForce RTX 5080 Aorus Infinity, 16GB, GDDR7, 256-bit, GV-N5080AORUS-IF-16GD</p>
-                    <p id="preco-produto-grid-horizontal">R$ 13.499,99</p>
+                    <p class="info-produto-card-produto">Placa de Video Gigabyte GeForce RTX 5080 Aorus Infinity, 16GB, GDDR7, 256-bit, GV-N5080AORUS-IF-16GD</p>
+                    <p class="preco-produto-card-produto">R$ 13.499,99</p>
                 </a>
             </div>
         </div>
-        <h2 class="titulo-grid-produtos-horizontais">Memórias RAM</h2>
-        <div class="grid-produtos-horizontais">
-            <div class="grid-horizontal">
+        <h2 class="titulo-grid-cards-produto">Memórias RAM</h2>
+        <div class="grid-horizontal-cards-produto">
+            <div class="card-produto">
                 <a href="#">
                     <img src="https://media.pichau.com.br/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/n/t/ntbsd4n32sp-161.jpg" alt="img-produto">
-                    <p id="info-produto-grid-horizontal">Memoria Para Notebook Netac Basic, 16GB (1x16GB), DDR4, 3200MHz, CL22, Preto, NTBSD4N32SP-16</p>
-                    <p id="preco-produto-grid-horizontal">R$ 809,99</p>
+                    <p class="info-produto-card-produto">Memoria Para Notebook Netac Basic, 16GB (1x16GB), DDR4, 3200MHz, CL22, Preto, NTBSD4N32SP-16</p>
+                    <p class="preco-produto-card-produto">R$ 809,99</p>
                 </a>
             </div>
-            <div class="grid-horizontal">
+            <div class="card-produto">
                 <a href="#">
                     <img src="https://media.pichau.com.br/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/c/m/cmk64gx5m2b6600c32122.jpg" alt="img-produto">
-                    <p id="info-produto-grid-horizontal">Memoria Corsair Vengeance, 64GB (2x32GB), DDR5, 6600MHz, CL32, Preto, CMK64GX5M2B6600C32</p>
-                    <p id="preco-produto-grid-horizontal">R$ 10.799,99</p>
+                    <p class="info-produto-card-produto">Memoria Corsair Vengeance, 64GB (2x32GB), DDR5, 6600MHz, CL32, Preto, CMK64GX5M2B6600C32</p>
+                    <p class="preco-produto-card-produto">R$ 10.799,99</p>
                 </a>
             </div>
-            <div class="grid-horizontal">
+            <div class="card-produto">
                 <a href="#">
                     <img src="https://media.pichau.com.br/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/k/f/kf588cu42rwa-24121.jpg" alt="img-produto">
-                    <p id="info-produto-grid-horizontal">Memoria Kingston Fury Renegade, RGB, 24GB (1x24GB), DDR5, 8800MT/s, CL42, Branco</p>
-                    <p id="preco-produto-grid-horizontal">R$ 4.489,99</p>
+                    <p class="info-produto-card-produto">Memoria Kingston Fury Renegade, RGB, 24GB (1x24GB), DDR5, 8800MT/s, CL42, Branco</p>
+                    <p class="preco-produto-card-produto">R$ 4.489,99</p>
                 </a>
             </div>
-            <div class="grid-horizontal">
+            <div class="card-produto">
                 <a href="#">
                     <img src="https://media.pichau.com.br/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/h/s/hsr-m4328dgms2.jpg" alt="img-produto">
-                    <p id="info-produto-grid-horizontal">Memoria Hawking, 8GB (1x8GB), DDR4, 3200MHz, Preto, HSR-M4328DGMS</p>
-                    <p id="preco-produto-grid-horizontal">R$ 429,99</p>
+                    <p class="info-produto-card-produto">Memoria Hawking, 8GB (1x8GB), DDR4, 3200MHz, Preto, HSR-M4328DGMS</p>
+                    <p class="preco-produto-card-produto">R$ 429,99</p>
                 </a>
             </div>
-            <div class="grid-horizontal">
+            <div class="card-produto">
                 <a href="#">
                     <img src="https://media.pichau.com.br/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/h/s/hsc416u32c4-16g.jpg" alt="img-produto">
-                    <p id="info-produto-grid-horizontal">Memoria Hiksemi Future, RGB, 16GB (1x16GB), DDR4, 3200MHz, Preta, HSC416U32C4-16G</p>
-                    <p id="preco-produto-grid-horizontal">R$ 1.089,99</p>
+                    <p class="info-produto-card-produto">Memoria Hiksemi Future, RGB, 16GB (1x16GB), DDR4, 3200MHz, Preta, HSC416U32C4-16G</p>
+                    <p class="preco-produto-card-produto">R$ 1.089,99</p>
                 </a>
             </div>
         </div>

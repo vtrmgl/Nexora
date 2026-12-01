@@ -128,7 +128,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meu Perfil - Nexora</title>
+    <title>Perfil</title>
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -145,23 +145,21 @@
                 <div class="alerta-erro"><?= e($mensagemErro) ?></div>
             <?php endif; ?>
 
-            <!-- Cabeçalho do Perfil -->
             <div class="card-perfil-cabecalho">
                 <img src="<?= e($fotoPerfil) ?>" alt="Foto de perfil">
                 <div class="info-cabecalho-perfil">
                     <h1><?= e($dadosUsuario['nome'] . ' ' . $dadosUsuario['sobrenome']) ?></h1>
-                    <p><?= e($dadosUsuario['email']) ?></p>
+                    <p id="email"><?= e($dadosUsuario['email']) ?></p>
                     <div class="badges-perfil">
-                        <span class="badge-nexora">Setor: <?= e($dadosUsuario['setor_nome']) ?></span>
-                        <span class="badge-nexora">Perfil: <?= e($dadosUsuario['perfil_nome']) ?></span>
+                        <span class="badge-info-perfil">Setor: <?= e($dadosUsuario['setor_nome']) ?></span>
+                        <span class="badge-info-perfil">Perfil: <?= e($dadosUsuario['perfil_nome']) ?></span>
                         <?php if (!empty($dadosUsuario['loja_nome'])): ?>
-                            <span class="badge-nexora">Loja: <?= e($dadosUsuario['loja_nome']) ?></span>
+                            <span class="badge-info-perfil">Loja: <?= e($dadosUsuario['loja_nome']) ?></span>
                         <?php endif; ?>
                     </div>
                 </div>
             </div>
 
-            <!-- Formulário de Edição de Dados -->
             <div class="card-secao-perfil">
                 <h2>Seus Dados Cadastrais</h2>
                 <form method="POST">
@@ -192,64 +190,62 @@
 
                     <div class="grade-campos-inputs-duplos">
                         <div>
-                            <label>CPF</label>
-                            <input type="text" value="<?= e($dadosUsuario['cpf']) ?>" disabled>
+                            <label for="cpf">CPF</label>
+                            <input type="text" id="cpf" value="<?= e($dadosUsuario['cpf']) ?>" disabled>
                         </div>
                         <div>
-                            <label>Membro desde</label>
-                            <input type="text" value="<?= date('d/m/Y H:i', strtotime($dadosUsuario['data_cadastro'])) ?>" disabled>
+                            <label for="data-cadastro">Membro desde</label>
+                            <input type="text" id="data-cadastro" value="<?= date('d/m/Y H:i', strtotime($dadosUsuario['data_cadastro'])) ?>" disabled>
                         </div>
                     </div>
 
-                    <button type="submit" class="btn-nexora-primario">Salvar Alterações</button>
+                    <button type="submit" class="botao-primario">Salvar Alterações</button>
                 </form>
             </div>
 
-            <!-- Histórico de Pedidos -->
-            <div class="card-secao-perfil">
-                <h2>Meus Pedidos Recentes</h2>
+            <div class="card-secao-perfil" style="text-align: center; border: none; background-color: antiquewhite; margin-top: -20px;">
+                <h1>Meus Pedidos Recentes</h1>
                 <?php if (empty($meusPedidos)): ?>
                     <p>Você ainda não realizou nenhum pedido.</p>
                 <?php else: ?>
-                    <table class="tabela-nexora">
-                        <thead>
-                            <tr>
-                                <th>Pedido</th>
-                                <th>Data</th>
-                                <th>Valor Total</th>
-                                <th>Status</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <?php foreach ($meusPedidos as $pedido): ?>
+                    <div class="card-tabela" style="width: 100%;">
+                        <table class="tabela">
+                            <thead>
                                 <tr>
-                                    <td>#<?= (int)$pedido['id'] ?></td>
-                                    <td><?= date('d/m/Y H:i', strtotime($pedido['data_tempo_pedido'])) ?></td>
-                                    <td>R$ <?= number_format((float)$pedido['valor_total'], 2, ',', '.') ?></td>
-                                    <td><?= e($pedido['status_pedido']) ?></td>
+                                    <th>Pedido</th>
+                                    <th>Data</th>
+                                    <th>Valor Total</th>
+                                    <th>Status</th>
                                 </tr>
-                            <?php endforeach; ?>
-                        </tbody>
-                    </table>
+                            </thead>
+                            <tbody>
+                                <?php foreach ($meusPedidos as $pedido): ?>
+                                    <tr>
+                                        <td>#<?= (int)$pedido['id'] ?></td>
+                                        <td><?= date('d/m/Y H:i', strtotime($pedido['data_tempo_pedido'])) ?></td>
+                                        <td>R$ <?= number_format((float)$pedido['valor_total'], 2, ',', '.') ?></td>
+                                        <td><?= e($pedido['status_pedido']) ?></td>
+                                    </tr>
+                                <?php endforeach; ?>
+                            </tbody>
+                        </table>
+                    </div>
                 <?php endif; ?>
             </div>
 
-            <!-- Zona de Desativação com Confirmação (Ponto 09 / 10) -->
             <div class="card-secao-perfil zona-perigo">
                 <h2>Encerrar Conta</h2>
-                <p>Ao desativar sua conta, seu status será alterado para <strong>Inativo</strong> e o acesso ao sistema será encerrado.</p>
-                <button type="button" class="btn-nexora-perigo" onclick="document.getElementById('confirmacao-conta').style.display='block'">
-                    Excluir / Desativar Minha Conta
-                </button>
+                <p style="color: #262626;">Ao desativar sua conta, seu status será alterado para <strong>Inativo</strong> e o acesso ao sistema será encerrado.</p>
+                <button type="button" class="botao-exclusao" onclick="document.getElementById('confirmacao-conta').style.display='block'">Excluir</button>
 
                 <div id="confirmacao-conta" class="caixa-confirmacao" style="display: none;">
-                    <p><strong>Deseja realmente excluir este usuário?</strong></p>
+                    <h3><strong>Deseja realmente excluir sua conta?</strong></h3>
                     <p>Usuário: <strong><?= e($dadosUsuario['nome'] . ' ' . $dadosUsuario['sobrenome']) ?></strong> (<?= e($dadosUsuario['email']) ?>)</p>
                     <form method="POST" style="display: flex; gap: 10px; margin-top: 10px;">
                         <input type="hidden" name="csrf_token" value="<?= e($csrfToken) ?>">
                         <input type="hidden" name="acao" value="desativar_conta">
-                        <button type="button" class="btn-nexora-secundario" onclick="document.getElementById('confirmacao-conta').style.display='none'">Cancelar</button>
-                        <button type="submit" class="btn-nexora-perigo">Confirmar</button>
+                        <button type="button" class="botao-secundario" onclick="document.getElementById('confirmacao-conta').style.display='none'">Cancelar</button>
+                        <button type="submit" class="botao-exclusao">Confirmar</button>
                     </form>
                 </div>
             </div>

@@ -195,7 +195,7 @@
             <label for="senha">Senha</label>
             <div class="campo-senha">
                 <input type="password" placeholder="********" maxlength="255" id="senha" name="senha">
-                <button type="button" id="mostrar-senha">
+                <button type="button" class="mostrar-senha" id="mostrar-senha">
                     <img src="img/olho_fechado.svg" alt="icone-olho" id="icone-olho">
                 </button>
             </div>
@@ -204,7 +204,7 @@
                 <input type="password" placeholder="********" maxlength="255" id="conf-senha" name="conf-senha">
             </div>
             
-            <input type="submit" value="Cadastre-se" id="Cadastre-se">
+            <input type="submit" value="Cadastre-se" class="botao-primario" id="Cadastre-se">
             <p>Já tem uma conta? <a href="login.php">Entre</a></p>
         </form>
     </main>

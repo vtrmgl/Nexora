@@ -82,11 +82,11 @@
             <label for="senha">Senha</label>
             <div class="campo-senha">
                 <input type="password" placeholder="********" maxlength="255" id="senha" name="senha">
-                <button type="button" id="mostrar-senha">
+                <button type="button" class="mostrar-senha" id="mostrar-senha">
                     <img src="img/olho_fechado.svg" alt="icone-olho" id="icone-olho">
                 </button>
             </div>
-            <input type="submit" value="Login" id="login">
+            <input type="submit" value="Login" class="botao-primario" id="login">
             <p>Não tem uma conta? <a href="cadastro.php">Cadastre-se</a></p>
         </form>
     </main>

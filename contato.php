@@ -41,7 +41,7 @@
                         <label for="mensagem">Mensagem</label>
                         <textarea type="text" placeholder="Explique a situação detalhadamente" id="mensagem" name="mensagem"></textarea>
                     </div>
-                    <input type="submit" value="Enviar mensagem">
+                    <input type="submit" value="Enviar mensagem" class="botao-primario" id="enviar">
                 </div>
             </form>
         </div>
